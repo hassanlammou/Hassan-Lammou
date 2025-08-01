@@ -1,2 +1,2 @@
 # Hassan-Lammou
-Hassan Lammou is een gepassioneerde jeugdbegeleider, een volleerd voetbaltrainer en een FIFA-gecertificeerd agent met een grote betrokkenheid bij de ontwikkeling van de volgende generatie atleten.
+Hassan Lammou is een gepassioneerde jeugdbegeleider, een volleerd voetbaltrainer en een FIFA-gecertificeerd agent met een grote betrokkenheid bij de ontwikkeling van de volgende generatie atleten. Met zijn jarenlange ervaring in de voetbalwereld heeft Hassan Lammou een reputatie opgebouwd vanwege zijn scherpe oog voor talent, strategisch inzicht en niet aflatende toewijding aan de ontwikkeling van de jeugd. Zijn werk wordt geleid door een sterk geloof in de kracht van sport om levens te veranderen en blijvende kansen voor jonge mensen te creëren.
